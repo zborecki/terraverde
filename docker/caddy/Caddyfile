@@ -1,0 +1,14 @@
+{
+    # Enable automatic HTTPS using Caddy's internal CA
+    local_certs
+}
+
+# Java Spring Boot (Vaadin)
+terraverde.localhost {
+    reverse_proxy backend-dev:8080
+}
+
+# pgAdmin
+pma.terraverde.localhost {
+    reverse_proxy pgadmin:80
+}

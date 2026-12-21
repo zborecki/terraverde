@@ -1,0 +1,26 @@
+
+services:
+  caddy:
+    image: caddy:2-alpine
+    container_name: terraverde-caddy
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ../caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    networks:
+      - terraverde-network
+
+networks:
+  terraverde-network:
+    name: terraverde-network
+    driver: bridge
+
+volumes:
+  caddy_data:
+    name: terraverde-caddy-data
+  caddy_config:
+    name: terraverde-caddy-config

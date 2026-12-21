@@ -11,6 +11,9 @@ This project is an independent full-stack implementation covering both frontend 
 
 Only the most representative views have been selected to demonstrate end-to-end development capabilities while keeping the project scope focused. The remaining views have been intentionally left unimplemented to avoid extending the use of a commercially licensed design beyond the selected scope without first verifying the applicable permissions with the original designer.
 
+## Docker Support
+The project supports docker compose for running application infrastructure and managing containerized services. Detailed configuration instructions, development environment setup and service management commands are available in [docs/docker.md](docs/docker.md).
+
 ## Design Credits & Attribution
 The user interface and user experience design of this project are based on the [Terraverde – Property Developer Website UI Kit](https://ui8.net/faisyal-rizki-b02e41/products/terraverde--property-developer-website-ui-kit), designed by [Faisyal Rizki](https://ui8.net/faisyal-rizki-b02e41/products) and published on UI8.
 

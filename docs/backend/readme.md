@@ -13,6 +13,6 @@ The backend is built using a set of technologies and tools that provide the foun
 | Language | Java | `24.0.1` |
 | Framework | Spring Boot | `4.2.1` |
 | Build Tool | Gradle (Kotlin DSL) | `9.8.0` |
-| Database | PostgreSQL | `x.x.x` |
+| Database | PostgreSQL | `17` |
 | ORM | Hibernate | `7.4.18` |
 | Admin UI | Vaadin | `25.4.0` |
