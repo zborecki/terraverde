@@ -1,0 +1,9 @@
+[data-theme="light"] {
+  --color-accent-main: oklch(80.619% 0.14688 101.322);
+  --color-background-main: oklch(100% 0.00011 271.152);
+  --color-secondary-main: oklch(95.759% 0.00255 107.1);
+  --color-primary-main: oklch(19.125% 0.00002 271.152);
+  --color-text-main: oklch(23.929% 0.00003 271.152);
+  --color-text-secondary: oklch(50.676% 0.00006 271.152);
+  --color-stroke-main: oklch(89.449% 0.0001 271.152);
+}

@@ -1,0 +1,24 @@
+@layer theme, base, components, utilities;
+
+@import "tailwindcss";
+@import "@heroui/styles"; 
+
+@import './palettes/light.css' layer(theme);
+
+:root {
+  --accent: var(--color-accent-main);
+  --accent-foreground: var(--color-text-main);
+
+  --line-height-120: 120%;
+  --line-height-130: 130%;
+  --line-height-140: 140%;
+}
+
+@theme {
+}
+
+@layer components {
+  .button {
+    @apply rounded-none;
+  }
+}

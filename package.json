@@ -1,0 +1,14 @@
+{
+  "name": "@terraverde",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "landing:dev": "bun --filter @terraverde/landing dev",
+    "landing:build": "bun --filter @terraverde/landing build",
+    "landing:start": "bun --filter @terraverde/landing start",
+    "landing:lint": "bun --filter @terraverde/landing lint"
+  }
+}
